@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbml xmlns="http://www.sbml.org/sbml/level2/version4" level="2" version="4">
+ <model id="ABC_model" name="A_to_B_to_C">
+  <listOfCompartments><compartment id="cell" name="cell" size="1" constant="true"/></listOfCompartments>
+  <listOfSpecies>
+   <species id="A" name="A" compartment="cell" initialConcentration="10" boundaryCondition="false" constant="false"/>
+   <species id="B" name="B" compartment="cell" initialConcentration="0" boundaryCondition="false" constant="false"/>
+   <species id="C" name="C" compartment="cell" initialConcentration="0" boundaryCondition="false" constant="false"/>
+  </listOfSpecies>
+  <listOfParameters>
+   <parameter id="k1" value="0.4" constant="true"/>
+   <parameter id="k2" value="0.2" constant="true"/>
+  </listOfParameters>
+  <listOfReactions>
+   <reaction id="R1" reversible="false">
+    <listOfReactants><speciesReference species="A" stoichiometry="1" constant="true"/></listOfReactants>
+    <listOfProducts><speciesReference species="B" stoichiometry="1" constant="true"/></listOfProducts>
+    <kineticLaw formula="k1*A"/>
+   </reaction>
+   <reaction id="R2" reversible="false">
+    <listOfReactants><speciesReference species="B" stoichiometry="1" constant="true"/></listOfReactants>
+    <listOfProducts><speciesReference species="C" stoichiometry="1" constant="true"/></listOfProducts>
+    <kineticLaw formula="k2*B"/>
+   </reaction>
+  </listOfReactions>
+ </model>
+</sbml>

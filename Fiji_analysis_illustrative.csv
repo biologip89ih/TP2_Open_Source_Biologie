@@ -1,0 +1,3 @@
+Analysis,Count,Average_Size_pixels2
+Synthetic example - threshold only (connected components),127,261.86
+Synthetic example - watershed,15,2191.27

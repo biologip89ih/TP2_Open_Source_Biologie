@@ -1,0 +1,1 @@
+CTCF = IntDen - (Area x Mean background)\n= 125000 - (850 x 40)\n= 91000\n
